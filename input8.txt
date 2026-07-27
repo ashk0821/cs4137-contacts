@@ -1,0 +1,10 @@
+9
+add apple
+add application
+add apply
+add banana
+find app
+find appl
+find applica
+find ban
+find xyz

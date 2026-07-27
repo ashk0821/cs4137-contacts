@@ -1,0 +1,6 @@
+5
+add abcdefghijklmnopqrstu
+find abcdefghijklmnopqrstu
+find abcdefghijklmnopqrst
+search abcdefghijklmnopqrstu
+search abcdefghij

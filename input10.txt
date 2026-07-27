@@ -1,0 +1,15 @@
+14
+find z
+search zebra
+add z
+add zebra
+add zebras
+find z
+search z
+search zebra
+search zebras
+add z
+find z
+search zzz
+add abcdefghijklmnopqrstu
+search abcdefghijklmnopqrstu

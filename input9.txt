@@ -1,0 +1,9 @@
+8
+add cat
+add catalog
+add cats
+find cat
+search cat
+search catalog
+search cata
+search dog

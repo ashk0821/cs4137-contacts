@@ -1,0 +1,8 @@
+7
+add superhero
+find super
+search superhero
+search super
+add super
+search super
+find super

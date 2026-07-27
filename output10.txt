@@ -1,0 +1,9 @@
+0
+no
+3
+yes
+yes
+yes
+4
+no
+yes

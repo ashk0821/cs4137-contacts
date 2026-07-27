@@ -1,0 +1,7 @@
+6
+find cat
+search cat
+add cat
+find cat
+search cat
+search caterpillar

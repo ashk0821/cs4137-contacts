@@ -1,0 +1,11 @@
+10
+add cat
+add car
+add cart
+add dog
+find ca
+find car
+find z
+add cat
+find ca
+search cat

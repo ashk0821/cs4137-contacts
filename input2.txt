@@ -1,0 +1,6 @@
+5
+add apple
+find ban
+search apple
+search app
+search banana

@@ -1,0 +1,7 @@
+6
+add a
+add b
+add a
+find a
+search a
+search ab
