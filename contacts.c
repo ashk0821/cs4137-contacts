@@ -67,8 +67,8 @@ static int find_partial(trie_node *root, const char *partial) {
 }
 
 /* Walk `word`'s letters; a broken path means "no". Otherwise the
- * result depends on the end-of-string marker, not just reachability --
- * the node may only be a prefix of some longer contact. */
+ * result depends on the end-of-string marker, not just reachability.
+ * The node may only be a prefix of some longer contact. */
 static int search_word(trie_node *root, const char *word) {
     trie_node *curr = root;
 
